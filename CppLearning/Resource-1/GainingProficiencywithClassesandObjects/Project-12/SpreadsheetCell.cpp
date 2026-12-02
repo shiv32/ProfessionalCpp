@@ -13,7 +13,7 @@ SpreadsheetCell::SpreadsheetCell(string_view initialValue)
     setString(initialValue);
 
     // The code will compile, link, and run, but will not do what you expect.
-    // SpreadsheetCell(stringToDouble(initialValue));
+    // SpreadsheetCell(stringToDouble(initialValue)); //WRONG: creates a temporary object
 }
 
 void SpreadsheetCell::setValue(double mValue)
