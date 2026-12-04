@@ -1,0 +1,52 @@
+
+-------------------------------------------------
+Your C++ program will:
+
+1. Detect your public IP address through your active Wi-Fi or Ethernet internet connection.
+2. Send an HTTP GET request to a geolocation API.
+3. Receive JSON containing your IP, city, country, latitude, longitude, ISP, region and timezone.
+4. Parse the JSON and display the information.
+--------------------------------------------------
+
+Recommended API: ip-api.com
+
+http://ip-api.com/json/
+
+Output:
+
+{
+  "status": "success",
+  "query": "255.255.0.1",
+  "city": "Bengaluru",
+  "country": "India",
+  "lat": 12.9753,
+  "lon": 77.591,
+  "isp": "Reliance Jio Infocomm Limited",
+  "regionName": "Karnataka",
+  "timezone": "Asia/Kolkata"
+}
+
+--------------------------------------------------
+Install dependencies (Manjaro):
+
+sudo pacman -S curl nlohmann-json
+--------------------------------------------------
+Compile and run:
+
+g++ -std=c++17 main.cpp -o ip_lookup \
+    $(pkg-config --cflags --libs libcurl)
+
+./ip_lookup
+--------------------------------------------------
+Output:
+
+IP: 157.35.9.150
+City: Bengaluru
+Country: India
+Latitude: 12.9753
+Longitude: 77.591
+Organization: Reliance Jio Infocomm Limited
+Region: Karnataka
+Timezone: Asia/Kolkata
+
+---------------------------------------------------
