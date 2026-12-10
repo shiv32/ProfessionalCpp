@@ -1,9 +1,3 @@
-/*
-Constructor Initializers part 1
-
-g++ -std=c++17 *.cpp -o test
-*/
-
 #include <iostream>
 #include "SpreadsheetCell.hpp"
 

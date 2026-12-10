@@ -1,12 +1,3 @@
-/*
-
-Explicitly Defaulted Constructors 
-Explicitly Deleted Constructors
-
-g++ -std=c++17 *.cpp -o test
-
-*/
-
 #include <iostream>
 #include "SpreadsheetCell.hpp"
 

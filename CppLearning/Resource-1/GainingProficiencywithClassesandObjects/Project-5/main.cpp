@@ -1,7 +1,3 @@
-/*
-The this Pointer
-*/
-
 #include <iostream>
 
 int main()

@@ -1,9 +1,3 @@
-/*
-Constructor Initializers part 2
-
-g++ -std=c++17 *.cpp -o test
-*/
-
 #include <iostream>
 #include "SomeClass.hpp"
 
