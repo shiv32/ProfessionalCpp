@@ -9,8 +9,9 @@ SpreadsheetCell::SpreadsheetCell()
 }
 
 /*
-If you use an in-class member initializer for mValue, then the single statement in this default
-constructor can be left out
+
+If you use an in-class member initializer for mValue, 
+then the single statement in this default constructor can be left out
 
 SpreadsheetCell::SpreadsheetCell()
 {
@@ -29,7 +30,7 @@ SpreadsheetCell::SpreadsheetCell(string_view initialValue)
     setString(initialValue);
 
     // The code will compile, link, and run, but will not do what you expect.
-    // SpreadsheetCell(stringToDouble(initialValue));
+    // SpreadsheetCell(stringToDouble(initialValue)); //WRONG: creates a temporary object
 }
 
 void SpreadsheetCell::setValue(double mValue)
