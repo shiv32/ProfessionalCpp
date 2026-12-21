@@ -5,7 +5,7 @@ int main()
 {
     system("clear && printf '\e[3J'"); // clean the terminal before output in linux
     
-    // EvenSequence p1 = {1.0, 2.0, 3.0, 4.0, 5.0, 6.0};
+    //EvenSequence p1 = {1.0, 2.0, 3.0, 4.0, 5.0, 6.0};
     EvenSequence p1{1.0, 2.0, 3.0, 4.0, 5.0, 6.0};
 
     p1.dump();
@@ -16,7 +16,7 @@ int main()
     }
     catch (const std::invalid_argument &e)
     {
-        std::cout << e.what() << std::endl;
+        std::cout <<"Exception : "<< e.what() << std::endl;
     }
 
     //-----------------------------------------------------------------------------------------------------
@@ -25,10 +25,13 @@ int main()
 
     // or
     /*
+
     std::vector<std::string> myVec;
+
     myVec.push_back("String 1");
     myVec.push_back("String 2");
     myVec.push_back("String 3");
+    
      */
 
     for (const auto &value : myVec)

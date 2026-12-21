@@ -25,5 +25,6 @@ void EvenSequence::dump() const
     {
         std::cout << value << ", ";
     }
+    
     std::cout << std::endl;
 }
