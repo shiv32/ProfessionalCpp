@@ -15,6 +15,7 @@ public:
 
     void setValue(double mValue);
     double getValue() const;
+    
     void setString(std::string_view inString);
     std::string getString() const;
 

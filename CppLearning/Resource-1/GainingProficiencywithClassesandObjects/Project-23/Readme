@@ -4,8 +4,9 @@
     //Make sure you avoid constructor recursion while using delegate constructors.
     class MyClass
     {
-    MyClass(char c) : MyClass(1.2) { }
-    MyClass(double d) : MyClass('m') { }
+        MyClass(char c) : MyClass(1.2) { }
+        
+        MyClass(double d) : MyClass('m') { }
     };
 
     g++ -std=c++17 *.cpp -o test

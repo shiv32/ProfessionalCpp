@@ -5,7 +5,7 @@ using namespace std;
 
 SpreadsheetCell::SpreadsheetCell(double initialValue)
 {
-    std::cout << __PRETTY_FUNCTION__ << std::endl;
+    cout << __PRETTY_FUNCTION__ << std::endl;
 
     mValue = initialValue;
 }
@@ -13,7 +13,7 @@ SpreadsheetCell::SpreadsheetCell(double initialValue)
 // Delegating Constructor
 SpreadsheetCell::SpreadsheetCell(string_view initialValue) : SpreadsheetCell(stringToDouble(initialValue))
 {
-    std::cout << __PRETTY_FUNCTION__ << std::endl;
+    cout << __PRETTY_FUNCTION__ << std::endl;
 }
 
 void SpreadsheetCell::setValue(double mValue)
