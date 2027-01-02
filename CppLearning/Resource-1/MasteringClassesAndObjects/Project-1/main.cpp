@@ -1,7 +1,3 @@
-/*
-    FRIENDS
-*/
-
 #include <iostream>
 
 #include "Bar.hpp"

@@ -1,11 +1,3 @@
-/*
-   Handling Moving with Move Semantics
-   Rvalue References
-
-    lvalues can appear on the left-hand side of an assignment.
-    rvalue is on the right-hand side of an assignment operator.
-*/
-
 #include <iostream>
 #include <string>
 

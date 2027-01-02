@@ -1,8 +1,3 @@
-/*
-   Handling Copying and Assignment
-   Disallowing Assignment and Pass-By-Value
-*/
-
 #include <iostream>
 #include "Spreadsheet.hpp"
 
