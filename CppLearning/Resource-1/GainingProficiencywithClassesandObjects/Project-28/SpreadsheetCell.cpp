@@ -33,9 +33,9 @@ SpreadsheetCell::SpreadsheetCell(const SpreadsheetCell &src) : mValue(src.mValue
 }
 
 /*
-    when you assign values to data members in the body of the copy constructor, you are
-    using the assignment operator on them, not the copy constructor, because they have already been
-    initialized.
+    When you assign values to data members in the body of the copy constructor, 
+    you are using the assignment operator on them, not the copy constructor, 
+    because they have already been initialized.
 */
 // SpreadsheetCell::SpreadsheetCell(const SpreadsheetCell &src)
 // {

@@ -1,0 +1,1 @@
+since C++17, guaranteed copy elision cannot be disabled, even using -fno-elide-constructors.
